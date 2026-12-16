@@ -1,0 +1,761 @@
+{
+ "schema": 1,
+ "revision": 56,
+ "version": "2026.12.16.56",
+ "minAppVersionCode": 9145,
+ "downloadBytes": 28074535305,
+ "installedBytes": 32756140477,
+ "files": 21069,
+ "packs": [
+  {
+   "id": "data-001",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.1.92/exvius-data-001-r20.zip",
+   "size": 1192033956,
+   "unpackedSize": 1311194012,
+   "sha256": "4e99b326c5160ec2970d6d41bb1a67064ac1baf3bd0be3b95b4d55aa2c533601"
+  },
+  {
+   "id": "data-002",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.1.92/exvius-data-002-r16.zip",
+   "size": 1259410225,
+   "unpackedSize": 1259067833,
+   "sha256": "33846b42e70476e2251cbd2fa6714dddde2f7e18a0c741e8f751f9a528468c15"
+  },
+  {
+   "id": "data-003",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.1.35/exvius-data-003.zip",
+   "size": 1459727148,
+   "unpackedSize": 1459535984,
+   "sha256": "851b97b907efed7a468e5975836a068dc3598d1487312278d1fb5603dd3d07cd"
+  },
+  {
+   "id": "data-004",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.1.0/exvius-data-004.zip",
+   "size": 1461737065,
+   "unpackedSize": 1461680191,
+   "sha256": "5becc95cffbb37cce94aa6495888c0462be8916a23adfc95e52fbbee6e4f54c9"
+  },
+  {
+   "id": "data-005",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.1.0/exvius-data-005.zip",
+   "size": 1462323274,
+   "unpackedSize": 1462269064,
+   "sha256": "cbb27daae0284190cb5a4ccd08f441d62425805d1e0a60653ebed110990d64b8"
+  },
+  {
+   "id": "data-006",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.1.35/exvius-data-006.zip",
+   "size": 1454232473,
+   "unpackedSize": 1454205553,
+   "sha256": "192f90ae220d08a2a0bb26fe5d36bd53e8f679376ec3307b06b5e4f02f1187ba"
+  },
+  {
+   "id": "data-007",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.1.0/exvius-data-007.zip",
+   "size": 1454004696,
+   "unpackedSize": 1453991192,
+   "sha256": "c98c348fa95978beffbc5efff1749d532288d9dc3ee1c255af70689ffbd1ce8e"
+  },
+  {
+   "id": "data-008",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.1.35/exvius-data-008.zip",
+   "size": 1481450703,
+   "unpackedSize": 1481399011,
+   "sha256": "86b1eefd5a98d34708f81572b59723f7efdd76a97ac2d10fa551aecdff95f564"
+  },
+  {
+   "id": "data-009",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.1.0/exvius-data-009.zip",
+   "size": 1462867356,
+   "unpackedSize": 1462753792,
+   "sha256": "629153e99f1268fb005d4367dd692dc8e5e242994bc7569021a4e081c41ac5c8"
+  },
+  {
+   "id": "data-010",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.1.92/exvius-data-010-r20.zip",
+   "size": 1290589744,
+   "unpackedSize": 1290352026,
+   "sha256": "9138175c4e8393cc4ad8b3d573212d1caec0174561ea75e80506c01feaa6586a"
+  },
+  {
+   "id": "data-011",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.1.35/exvius-data-011.zip",
+   "size": 94280466,
+   "unpackedSize": 94273940,
+   "sha256": "2267ebc4c07e2d8ea2a84b06add8b4598e642ea8beb5c47b57cad2bb41c879c3"
+  },
+  {
+   "id": "story-movies-003",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.1.5/exvius-story-movies-revision3.zip",
+   "size": 96505060,
+   "unpackedSize": 101886463,
+   "sha256": "704fd85eea44531863a3f7508ac4cf230d8527f112f2e3ca9a0cfdf625788657"
+  },
+  {
+   "id": "mitra-arrival",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/data-r4/exvius-mitra-arrival-r4.zip",
+   "size": 3716,
+   "unpackedSize": 61440,
+   "sha256": "0aaa60065e41a05005be0dd477182287e78f3c2b4f8960bc64dd061c6b074e8c"
+  },
+  {
+   "id": "nv-fragment-table",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.1.35/exvius-nv-fragments-r5.zip",
+   "size": 277821,
+   "unpackedSize": 277505,
+   "sha256": "1fb4fd8e9a7af6f023f6788ee9b75bee01775e3c9b8fa4e0ec397971bdc5cb48"
+  },
+  {
+   "id": "quest-rewards-and-shop-text",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.1.35/exvius-quest-rewards-r6.zip",
+   "size": 656028,
+   "unpackedSize": 665104,
+   "sha256": "86639db5298bc71f16f6e5dfcc2e6fa233f50ad6ce507e37d86cb64e5ba4477b"
+  },
+  {
+   "id": "kira-event",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.1.35/exvius-kira-r7.zip",
+   "size": 55335394,
+   "unpackedSize": 91363965,
+   "sha256": "57cfb0c2d6df49e1c695347d863a2b229aeeac96c156cf02b0ef22211b86988f"
+  },
+  {
+   "id": "mitra-forge",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/data-r8/exvius-mitra-forge-r8.zip",
+   "size": 3717,
+   "unpackedSize": 61440,
+   "sha256": "cc3950fb7887e2b4e78917bbb6560823277743418a2437f8125361db06f979bc"
+  },
+  {
+   "id": "mitra-story-followup",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/data-r9/exvius-mitra-story-r9.zip",
+   "size": 3713,
+   "unpackedSize": 61440,
+   "sha256": "f2d59c981f3ad1d3d511e872314c74eec5bb1fd12473a9b820f76b87ee3bf854"
+  },
+  {
+   "id": "content-001",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.1.35/exvius-content-001.zip",
+   "size": 1466193439,
+   "unpackedSize": 1465849113,
+   "sha256": "bdbaf3a9471727d02376e98349e50b4a55b345b28fb927ee0acecc04d9645099"
+  },
+  {
+   "id": "content-002",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.1.35/exvius-content-002.zip",
+   "size": 1473911430,
+   "unpackedSize": 1473838610,
+   "sha256": "c54e135ac99e3ae7e06e9aa26b746f98c84517dfd9cece7db1c778511d55fdda"
+  },
+  {
+   "id": "content-003",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.1.92/exvius-content-003-r20.zip",
+   "size": 947697126,
+   "unpackedSize": 1090718617,
+   "sha256": "b4d5e486084cd7f3b15ba1bbc5dda8add86af9ca2892fab8ecc29811bd1bffcb"
+  },
+  {
+   "id": "equipment-enhancement",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.1.36/exvius-equipment-enhancement-r13.zip",
+   "size": 5523384,
+   "unpackedSize": 5510018,
+   "sha256": "4d3fe54e15894e07c592aefa97325c5053372e833524aefdc4655cc27aa7617f"
+  },
+  {
+   "id": "overwrite-repair-1",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.1.92/exvius-overwrite-repair-1-r20.zip",
+   "size": 1461608017,
+   "unpackedSize": 1461301485,
+   "sha256": "bb253fa94d235a24a7ecc86234d0b8d26883bddef39f0dd60c3da6f0c5bb4a9f"
+  },
+  {
+   "id": "overwrite-repair-2",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.1.92/exvius-overwrite-repair-2-r15.zip",
+   "size": 1200686658,
+   "unpackedSize": 1332110907,
+   "sha256": "3602139c4683516233b30cde5892c7f494bc88df21f12c52171a7546816227b2"
+  },
+  {
+   "id": "event-sub11",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.1.92/exvius-event-sub11-r21.zip",
+   "size": 427739,
+   "unpackedSize": 1540804,
+   "sha256": "4d8e62be91d61cc86b1b33416217583be0744770359722a6a16b5ecbc388f4c4"
+  },
+  {
+   "id": "phone-tested-data-r24",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.1.92/exvius-phone-tested-data-r24.zip",
+   "size": 133533515,
+   "unpackedSize": 175890800,
+   "sha256": "0fb79f2106d3e3b13d73854cc79e1f21125c557d71c1eb11fad326f793a7b83e"
+  },
+  {
+   "id": "phone-tested-data-r25",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.1.92/exvius-phone-tested-data-r25.zip",
+   "size": 113946806,
+   "unpackedSize": 128858512,
+   "sha256": "3bc64c496b591f48f600496d59bd8754e3ced41a8e24e0c69be3a351cb943ef5"
+  },
+  {
+   "id": "quest-raid-event-data-r36",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.1.92/exvius-quest-raid-event-data-r36.zip",
+   "size": 219757753,
+   "unpackedSize": 876514780,
+   "sha256": "1feb18104cdc00ca677c9b24c56e9cf60646856ad9a27b60cb63624fe816737a"
+  },
+  {
+   "id": "story-town-maps-r37",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.1.92/exvius-story-town-maps-r37.zip",
+   "size": 108465,
+   "unpackedSize": 963743,
+   "sha256": "e25218e0876fc873f4372863cd03f87978ec3a6bc0ab8d93f157f84a4f86fd71"
+  },
+  {
+   "id": "client-assets",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.1.92/exvius-story-recovery-r38.zip",
+   "size": 132564745,
+   "unpackedSize": 136300621,
+   "sha256": "93bec520e1aef6e7b1a9897eeb028c4039d06e0c452190a4114ce90fe81f7405"
+  },
+  {
+   "id": "trust-reward-ids-r38",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.1.92/exvius-trust-reward-ids-r38.zip",
+   "size": 3117249,
+   "unpackedSize": 27487658,
+   "sha256": "438e8d9fe998aa9a3e10443f359b29e26aa5e56f37b5e93dcc274a642c73ef82"
+  },
+  {
+   "id": "trust-reward-ids-r39",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.1.93/exvius-trust-reward-ids-r39.zip",
+   "size": 181732905,
+   "unpackedSize": 377014225,
+   "sha256": "ca81928aa34acc5e752b27403f4446b08b63c448ca5d144a6f4f51931b368ff9"
+  },
+  {
+   "id": "season5-data-r40",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.2.6/exvius-season5-data-r40.zip",
+   "size": 1224661698,
+   "unpackedSize": 1814355543,
+   "sha256": "d4a4ff5fb3a9c47cb1d8b66d9f7c82c86997d524703115b816fd9a4ca3967046"
+  },
+  {
+   "id": "reference-recovery-r41",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.2.6/exvius-reference-recovery-r41.zip",
+   "size": 78098366,
+   "unpackedSize": 218797556,
+   "sha256": "a8b96020584260af95f4eec6b09a01d962537ec186e99b376e009bcf2c6de135"
+  },
+  {
+   "id": "unit-movies-r42",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.2.6/exvius-unit-movies-r42.zip",
+   "size": 38559336,
+   "unpackedSize": 41218287,
+   "sha256": "2a15bc4c87ff4d9a1ed14c0ed7478904d4e51ca39156822fddf90e8ee16b7c9b"
+  },
+  {
+   "id": "master-id-audit-r43",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.2.6/exvius-master-id-audit-r43.zip",
+   "size": 198466441,
+   "unpackedSize": 382811821,
+   "sha256": "c650da684ee3accda85f068fedbdf798a96ba7e4828c5bebfbccf9fc101443a8"
+  },
+  {
+   "id": "content-r44",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.2.6/exvius-content-r44.zip",
+   "size": 283723996,
+   "unpackedSize": 735736836,
+   "sha256": "87d8a5c019b2b177269ef7cd40f4821400c1dd0ae1002e6cb0cfeeeb5d644d4b"
+  },
+  {
+   "id": "content-r45",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.2.6/exvius-content-r45.zip",
+   "size": 204681150,
+   "unpackedSize": 454263887,
+   "sha256": "3cd3ae0245a81de609c55bf4867971717377e7368037f99214ab18a91c09c716"
+  },
+  {
+   "id": "content-r47",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.2.6/exvius-content-r47.zip",
+   "size": 163206125,
+   "unpackedSize": 382646580,
+   "sha256": "f4047980afae564d033a2ea23f4cda8c2dcf46404b992936c6aa8dac001c2fa8"
+  },
+  {
+   "id": "content-r48",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.2.6/exvius-content-r48.zip",
+   "size": 128473144,
+   "unpackedSize": 215396430,
+   "sha256": "4921639b2c6b78102e386e6bd45f8437d237d24d8973f5bb08e1b154965491ee"
+  },
+  {
+   "id": "content-r49",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.2.6/exvius-content-r49.zip",
+   "size": 286393556,
+   "unpackedSize": 818472521,
+   "sha256": "273f73939b33c0499f91bd0e7c14301fdf240481647400b0a0ec18c20fe47d64"
+  },
+  {
+   "id": "content-r50",
+   "size": 113238268,
+   "unpackedSize": 120792871,
+   "sha256": "53ec9b09e8a2a7eddddcd2174c2ff4cace87e97c73d54ddedf99234fe5fcb7a5",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.2.7/exvius-content-r50.zip"
+  },
+  {
+   "id": "content-r51",
+   "size": 126257246,
+   "unpackedSize": 189794300,
+   "sha256": "a1f4342b3c2d72a457a00118fb97db95dc8470867c87574d6353a76e21dbd35c",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.2.10/exvius-content-r51.zip"
+  },
+  {
+   "id": "content-r52",
+   "size": 135049163,
+   "unpackedSize": 312351081,
+   "sha256": "c03d8565e59eb22f16869d3f997d838f04b0635553a187370c0e03b6a2af8288",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.2.10/exvius-content-r52.zip"
+  },
+  {
+   "id": "content-r53",
+   "size": 239647112,
+   "unpackedSize": 622313683,
+   "sha256": "ed548be6dce9937b85f724036f378577dbd175acd08d41698e89b56530354d0d",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.2.10/exvius-content-r53.zip"
+  },
+  {
+   "id": "content-r54",
+   "size": 131630377,
+   "unpackedSize": 255231587,
+   "sha256": "e492950460bdd6bee1c14ed5f9b739322a6770a54dbe46f8d09e06e6823808d0",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.2.11/exvius-content-r54.zip"
+  },
+  {
+   "id": "ko-clean-01",
+   "size": 16433246,
+   "unpackedSize": 16433112,
+   "sha256": "62980bdf26fc219022df71802eaf358510a42a10a1df77de3b71f1e07f73a08e",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/ko-clean/62980bdf26fc219022df71802eaf358510a42a10a1df77de3b71f1e07f73a08e.zip"
+  },
+  {
+   "id": "ko-clean-02",
+   "size": 46166788,
+   "unpackedSize": 46157492,
+   "sha256": "e249c0654f2e714fcde4d7ae9a232b245ba1527298385a5947a78360c6c9d967",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/ko-clean/e249c0654f2e714fcde4d7ae9a232b245ba1527298385a5947a78360c6c9d967.zip"
+  },
+  {
+   "id": "ko-clean-03",
+   "size": 46223952,
+   "unpackedSize": 46211380,
+   "sha256": "135d3fa26133e38e51863c1dc180492896914c02d562891fb06a56651c94b599",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/ko-clean/135d3fa26133e38e51863c1dc180492896914c02d562891fb06a56651c94b599.zip"
+  },
+  {
+   "id": "ko-clean-04",
+   "size": 40515868,
+   "unpackedSize": 40514378,
+   "sha256": "3bbece08a18bd57d6c25d43faeaaf390b5e4dabe617d8f1e487c4b725a4c5c28",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/ko-clean/3bbece08a18bd57d6c25d43faeaaf390b5e4dabe617d8f1e487c4b725a4c5c28.zip"
+  },
+  {
+   "id": "ko-clean-05",
+   "size": 9124333,
+   "unpackedSize": 84928476,
+   "sha256": "187e3b4b3fdaea051d99a20e48f189a81eb28bf8887f080e5967bc1af2c81beb",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/ko-clean/187e3b4b3fdaea051d99a20e48f189a81eb28bf8887f080e5967bc1af2c81beb.zip"
+  },
+  {
+   "id": "ko-clean-06",
+   "size": 4816413,
+   "unpackedSize": 26773893,
+   "sha256": "0b18b752672fdcba9873ac2d26ba39231f57d17e3ab5ee5751f966b1c28303ec",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/ko-clean/0b18b752672fdcba9873ac2d26ba39231f57d17e3ab5ee5751f966b1c28303ec.zip"
+  },
+  {
+   "id": "ko-clean-07",
+   "size": 47072058,
+   "unpackedSize": 46969764,
+   "sha256": "cbc78a46d489b8278ec537b510f061fd24fd8bb49b7187106719c0c9b2611794",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/ko-clean/cbc78a46d489b8278ec537b510f061fd24fd8bb49b7187106719c0c9b2611794.zip"
+  },
+  {
+   "id": "ko-clean-08",
+   "size": 47188398,
+   "unpackedSize": 47107638,
+   "sha256": "fda0bc720776a9f87e7df933f80cdea7866912351d53d2a3c82b2ed6973d22b7",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/ko-clean/fda0bc720776a9f87e7df933f80cdea7866912351d53d2a3c82b2ed6973d22b7.zip"
+  },
+  {
+   "id": "ko-clean-09",
+   "size": 23905667,
+   "unpackedSize": 23795671,
+   "sha256": "f2c3d24502f11ed073a23cb3fc8d76c27288a75d76b5fc323bebf112018aecbe",
+   "url": "https://github.com/Elvlin/exvius-offline/releases/download/ko-clean/f2c3d24502f11ed073a23cb3fc8d76c27288a75d76b5fc323bebf112018aecbe.zip"
+  },
+  {
+   "id": "ko-story-01",
+   "size": 60003023,
+   "unpackedSize": 59935995,
+   "sha256": "1efa7be7d440e6776522930dd203290412549b35d4e0c85a7cc20ae8dfc93209",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-01.zip"
+  },
+  {
+   "id": "ko-story-02",
+   "size": 59985728,
+   "unpackedSize": 59962780,
+   "sha256": "e6cfaa5f785b98bce58dec4d8abd2e18a481745ad8c54a00ea0a8a3eb74ae0a8",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-02.zip"
+  },
+  {
+   "id": "ko-story-03",
+   "size": 59011660,
+   "unpackedSize": 58958638,
+   "sha256": "92b3896f937694125b5a6ca57cb7e04f4e665ad839fc5110f5dadd8978b4a553",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-03.zip"
+  },
+  {
+   "id": "ko-story-04",
+   "size": 60119450,
+   "unpackedSize": 59996156,
+   "sha256": "29c71526144d101c1f2558ed82e267dc470d9edd6099d38021b6b8a565c6fb0d",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-04.zip"
+  },
+  {
+   "id": "ko-story-05",
+   "size": 60044578,
+   "unpackedSize": 59972464,
+   "sha256": "54f281fe6dcb949fa49991bad36d5482b7adffda4ee00376544a6275616bc41a",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-05.zip"
+  },
+  {
+   "id": "ko-story-06",
+   "size": 59965871,
+   "unpackedSize": 59905383,
+   "sha256": "21f9ee2043aaa1c2429014597a411d8b71073f5da7a0f7cadee2b527193dfa52",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-06.zip"
+  },
+  {
+   "id": "ko-story-07",
+   "size": 59312183,
+   "unpackedSize": 59263115,
+   "sha256": "eda4ab0e9944c1dcc2aabb20f55d050e864cd25dd49b83ee2de3efad97861766",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-07.zip"
+  },
+  {
+   "id": "ko-story-08",
+   "size": 51452689,
+   "unpackedSize": 51406295,
+   "sha256": "10b3d5973779010fe27fdc07d7e32f0368d172d30d9c6d87531036b25870bb30",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-08.zip"
+  },
+  {
+   "id": "ko-story-09",
+   "size": 59856971,
+   "unpackedSize": 59831937,
+   "sha256": "b30958035377b34d2cca746569760f4a82f1c4272a15cd692e81cf20ccb8a7bf",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-09.zip"
+  },
+  {
+   "id": "ko-story-10",
+   "size": 59748794,
+   "unpackedSize": 59721668,
+   "sha256": "07220412dbe3e0c431599506551517f14aea8832751adb968dc26f8fabbfec89",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-10.zip"
+  },
+  {
+   "id": "ko-story-11",
+   "size": 39776574,
+   "unpackedSize": 39749066,
+   "sha256": "05d69cddb8c73fa0bbe91f689d7761e853b039f452641a5e39c0cc3c68374c78",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-11.zip"
+  },
+  {
+   "id": "ko-story-12",
+   "size": 59167448,
+   "unpackedSize": 59157130,
+   "sha256": "68408fbcd15898f3007421197a1ccc69e4d2c8ae5e0c904057824ded1cc488b0",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-12.zip"
+  },
+  {
+   "id": "ko-story-13",
+   "size": 56354095,
+   "unpackedSize": 56334203,
+   "sha256": "727dfe739a02c9856314a19767c5629c3cba91fb60f049d71b8647939558b0d6",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-13.zip"
+  },
+  {
+   "id": "ko-story-14",
+   "size": 59073368,
+   "unpackedSize": 59070770,
+   "sha256": "426d1a1bd0ff34e88da6dbe4ad27a26050f4a06804344da396776315de68c6bd",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-14.zip"
+  },
+  {
+   "id": "ko-story-15",
+   "size": 58977844,
+   "unpackedSize": 58975070,
+   "sha256": "93e482671aba3b02c96cee42718340ca61484dea4c1f8dc7b18f012aadd5a2fa",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-15.zip"
+  },
+  {
+   "id": "ko-story-16",
+   "size": 59872399,
+   "unpackedSize": 59869625,
+   "sha256": "07fdd3a1349a71a9308261debdcc09fff0bf3db4d3af143145d6e53579b8ba59",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-16.zip"
+  },
+  {
+   "id": "ko-story-17",
+   "size": 53871551,
+   "unpackedSize": 53869293,
+   "sha256": "717c670f768e23d9d761ec779b32d9bed240e666b495171bbe7185286eef9a72",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-17.zip"
+  },
+  {
+   "id": "ko-story-18",
+   "size": 59056600,
+   "unpackedSize": 59053826,
+   "sha256": "488b4c82cf744bdd125605ee1f76eca4da8cd7e414fac4bc3d932803dae9f71e",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-18.zip"
+  },
+  {
+   "id": "ko-story-19",
+   "size": 55922564,
+   "unpackedSize": 55919790,
+   "sha256": "c2cfc3acf647b13d95c22ce9dcd9ea958b282377364e51ebdeb7c340104ac7a2",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-19.zip"
+  },
+  {
+   "id": "ko-story-20",
+   "size": 57163634,
+   "unpackedSize": 57161032,
+   "sha256": "411072cfc4d1278586cc68c4dffe6faf3911bd359d9815c878dbffb619b798f9",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-20.zip"
+  },
+  {
+   "id": "ko-story-21",
+   "size": 58642267,
+   "unpackedSize": 58639837,
+   "sha256": "6fd598ef55e4575e21b098129ab8d640f80a12934fcb0165c4729cf409255f4f",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-21.zip"
+  },
+  {
+   "id": "ko-story-22",
+   "size": 59061292,
+   "unpackedSize": 59058692,
+   "sha256": "c7423b5f19487f217b686e4580a07f89cf6efe53da6cd2bc270ca0b1cc1e9cc2",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-22.zip"
+  },
+  {
+   "id": "ko-story-23",
+   "size": 57721616,
+   "unpackedSize": 57719186,
+   "sha256": "5ce26a12ff7403d62138c4c4029b3600fe2610d006ac1e72ff2eda50099ce4b3",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-23.zip"
+  },
+  {
+   "id": "ko-story-24",
+   "size": 57702243,
+   "unpackedSize": 57699497,
+   "sha256": "979d2869944d1d5e26fa02e1f0ff96521e22a6379b2d795e884cf19612ae87a9",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-24.zip"
+  },
+  {
+   "id": "ko-story-25",
+   "size": 54865243,
+   "unpackedSize": 54862501,
+   "sha256": "2e1a7c0ba6a29a5a043479ef4daa1b25d87106f74963979c6501d8f84a8f266d",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-25.zip"
+  },
+  {
+   "id": "ko-story-26",
+   "size": 59203981,
+   "unpackedSize": 59200827,
+   "sha256": "7a6eefe7b0e7870ba6aa5abfdf5559ee107408cba36edc4e725fa111ab81e5a5",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-26.zip"
+  },
+  {
+   "id": "ko-story-27",
+   "size": 57784618,
+   "unpackedSize": 57782338,
+   "sha256": "8931776225d5db79bae259e533f809db9ec5c6407e8f944504537b4f6b67f87d",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-27.zip"
+  },
+  {
+   "id": "ko-story-28",
+   "size": 51670923,
+   "unpackedSize": 51668803,
+   "sha256": "63e0c9c2d26dd8c270a81e2ee30df975f8f938d1fc05576e18e44cd5f2cb6f27",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-28.zip"
+  },
+  {
+   "id": "ko-story-29",
+   "size": 59410382,
+   "unpackedSize": 59408256,
+   "sha256": "9b6522d24fbe9cba6a9107d19b0592e34cd7c28bb23047911258de9c8c77b797",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-29.zip"
+  },
+  {
+   "id": "ko-story-30",
+   "size": 59743011,
+   "unpackedSize": 59740201,
+   "sha256": "dd14fc861d5ee2333deada3c198dff108acf12b84c45545c52f23735766863eb",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-30.zip"
+  },
+  {
+   "id": "ko-story-31",
+   "size": 55276541,
+   "unpackedSize": 55274963,
+   "sha256": "dfc319d1e7c692878a53298504a7dccb03bc314e82a63b69420222b812780f49",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-31.zip"
+  },
+  {
+   "id": "ko-story-32",
+   "size": 57060935,
+   "unpackedSize": 57059869,
+   "sha256": "fcce92e970c381dc30f89dc12e00462b22881ab0f7525dda73c90f6b9a15ed57",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-32.zip"
+  },
+  {
+   "id": "ko-story-33",
+   "size": 50429454,
+   "unpackedSize": 50428214,
+   "sha256": "6749ef5db9826550af163051ab66883e3ab5634f1a4159938f29e140a402e20a",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-33.zip"
+  },
+  {
+   "id": "ko-story-34",
+   "size": 55669237,
+   "unpackedSize": 55667301,
+   "sha256": "49998c3d860c019fb6c2aa7455d2108d76d1b2b8cb08180aba33a9097b11f760",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-34.zip"
+  },
+  {
+   "id": "ko-story-35",
+   "size": 59472279,
+   "unpackedSize": 59470171,
+   "sha256": "8bbe4afa9728b9863027037685b915bc266fb7e4f21a1e72770c16e0550333f2",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-35.zip"
+  },
+  {
+   "id": "ko-story-36",
+   "size": 59778760,
+   "unpackedSize": 59777346,
+   "sha256": "875fa11fc90f7ae38969edd6323d8705b8214dab4fb70763c959f850fede5404",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-36.zip"
+  },
+  {
+   "id": "ko-story-37",
+   "size": 54423102,
+   "unpackedSize": 54421514,
+   "sha256": "ac0da80fe7e0f1f41c5179b7a6a38dbb76b59cdfadc2b782faba2fda55918694",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-37.zip"
+  },
+  {
+   "id": "ko-story-38",
+   "size": 53941225,
+   "unpackedSize": 53939289,
+   "sha256": "437af0e743f045cc030b5990a272076483cfc8b956658314eaa02c2eaaa4f081",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-38.zip"
+  },
+  {
+   "id": "ko-story-39",
+   "size": 57321065,
+   "unpackedSize": 57320173,
+   "sha256": "8b6416774d34475a386ceabc928eecbe1d5260765d32b98409049fbdf4f508b3",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-39.zip"
+  },
+  {
+   "id": "ko-story-40",
+   "size": 59461942,
+   "unpackedSize": 59460180,
+   "sha256": "b3c4ca0bf2abc6afe15524263d1bf99192eb96acc23b8f31cb436cedf79fbbaa",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-40.zip"
+  },
+  {
+   "id": "ko-story-41",
+   "size": 55792460,
+   "unpackedSize": 55789654,
+   "sha256": "c7ec7c9857e7157f63ee58c136fd3fda6d6a074309144d7372f630667ace734c",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-41.zip"
+  },
+  {
+   "id": "ko-story-42",
+   "size": 55958787,
+   "unpackedSize": 55956155,
+   "sha256": "198533cafbfdead9784bee57f3c50b3d3f761e958c3cbe7fd610bbafa1ebd741",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-42.zip"
+  },
+  {
+   "id": "ko-story-43",
+   "size": 58289095,
+   "unpackedSize": 58286289,
+   "sha256": "ccd6c1a409948afa619b49142cd0dc491059f5dbccb8c42e7dba8f7b737a988c",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-43.zip"
+  },
+  {
+   "id": "ko-story-44",
+   "size": 57969754,
+   "unpackedSize": 57967122,
+   "sha256": "456327322946faa6333bb6b43e29a5b622b7e3348c7e76d695cd1b55f304d5e0",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-44.zip"
+  },
+  {
+   "id": "ko-story-45",
+   "size": 59305966,
+   "unpackedSize": 59302654,
+   "sha256": "1168a584097227d91eccaf20284ef471f1b789ca26d982b49983298baec88197",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-45.zip"
+  },
+  {
+   "id": "ko-story-46",
+   "size": 55227770,
+   "unpackedSize": 55225856,
+   "sha256": "5ac176cc657f3202377e2f113a703ef2e75fb72a0ede0b883cdeec58e2ee02d1",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-46.zip"
+  },
+  {
+   "id": "ko-story-47",
+   "size": 48773654,
+   "unpackedSize": 48772600,
+   "sha256": "7c6b9c4708bba2acad46203e64be58b27d648d6e3ba2d31d2bc5f7fee0cffdaa",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-47.zip"
+  },
+  {
+   "id": "ko-story-48",
+   "size": 50829542,
+   "unpackedSize": 50828488,
+   "sha256": "c8366bc82d2b7c49a65d3c37290f737a5313bccccfa017475f350fc8bae00813",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-48.zip"
+  },
+  {
+   "id": "ko-story-49",
+   "size": 59596838,
+   "unpackedSize": 59595776,
+   "sha256": "af4013e84b373cb17dd91a31d51c170ec98f25c88952fe4d7ae0e5dae6be2ca6",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-49.zip"
+  },
+  {
+   "id": "ko-story-50",
+   "size": 49524258,
+   "unpackedSize": 49523192,
+   "sha256": "4c3bfa0edca95507393f63a25e337f26f3be6e7634cd897a0ae40f61e2b18e0f",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-50.zip"
+  },
+  {
+   "id": "ko-story-51",
+   "size": 36105554,
+   "unpackedSize": 36104662,
+   "sha256": "a203a31736e54d0f379cddac04fae7732c63d44d51fbaf648cf8a11c42afc83d",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v1.0.0/ko-story-51.zip"
+  }
+ ],
+ "app": {
+  "version": "0.2.11",
+  "versionName": "offline.2.11",
+  "versionCode": 9145,
+  "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.2.11/exvius-offline-v0.2.11.apk",
+  "size": 41995480,
+  "sha256": "86d540d1f4030e6321683a73f15a938acdc9f642559de9fa05cd36d866f1c1b3"
+ }
+}
