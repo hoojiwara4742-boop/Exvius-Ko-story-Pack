@@ -1,0 +1,65 @@
+name: build-lite-v1
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'lite-build/RUN_REQUEST'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lite-v1-build
+  cancel-in-progress: false
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Checkout (lite-build only)
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: lite-build
+
+      - name: Free disk space & print environment
+        run: |
+          df -h
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost /opt/google/chrome /usr/share/swift /usr/local/share/powershell /usr/share/chromium 2>/dev/null || true
+          sudo apt-get clean || true
+          docker image prune -af || true
+          df -h
+          python3 -c "import sys,zlib; print('python',sys.version); print('zlib',zlib.ZLIB_VERSION,zlib.ZLIB_RUNTIME_VERSION)"
+          gh --version
+
+      - name: Build 43 packs (download sources -> assemble -> verify -> upload zips)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LITE_OUT: ${{ github.workspace }}/lite-run
+          LITE_REPORT_DIR: ${{ github.workspace }}/lite-run-out
+          LITE_REPO: ${{ github.repository }}
+        run: python3 lite-build/run_on_runner.py --mode build
+
+      - name: Publish manifests last + post-verify
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LITE_OUT: ${{ github.workspace }}/lite-run
+          LITE_REPORT_DIR: ${{ github.workspace }}/lite-run-out
+          LITE_REPO: ${{ github.repository }}
+        run: |
+          python3 lite-build/run_on_runner.py --mode publish-manifests
+          python3 lite-build/run_on_runner.py --mode post-verify
+
+      - name: Upload run reports (artifact)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lite-v1-run-report-${{ github.run_id }}
+          path: lite-run-out/
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Disk usage after run
+        if: always()
+        run: df -h
