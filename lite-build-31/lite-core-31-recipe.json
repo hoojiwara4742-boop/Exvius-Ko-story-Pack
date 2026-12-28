@@ -1,0 +1,97 @@
+{
+ "schema": "ffbe-lite-core-31-recipe/1",
+ "note": "lite-v1 부팅 수리 덧붙임 팩(lite-core-31) · 부팅 필수 tuto/PRE_TUTO 영화 3개를 lite-movie-story-01/02 에서 그대로 복사해 STORE 로 묶는다(원본 팩은 재압축하지 않음). work/r124_lite_1kb_error/REPORT.md 근거.",
+ "packId": "lite-core-31",
+ "target": {
+  "liteRevision": 6000,
+  "optionalRevision": 6001,
+  "version": "2026.12.29.lite.6000",
+  "optionalVersion": "2026.12.29.lite.6001",
+  "releaseTag": "lite-v1",
+  "urlBase": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/"
+ },
+ "base": {
+  "latestLite": {
+   "file": "latest-lite.base.json",
+   "size": 11892,
+   "sha256": "fdcade2933b34bdd4fb609d9a79b9a78c4edfb54e3bbcffa9767cc0964e12343",
+   "revision": 5000
+  },
+  "optionalMovies": {
+   "file": "optional-movies.base.json",
+   "size": 7787,
+   "sha256": "eb576c60d2dedd47163f891ace90745b4769f5a434ac351ecf575e441efa3e2f",
+   "revision": 5001
+  }
+ },
+ "zip": {
+  "dateTime": [
+   2026,
+   12,
+   28,
+   0,
+   0,
+   0
+  ],
+  "compress": "store",
+  "forceZip64": false,
+  "allowZip64": true
+ },
+ "sourcePacks": [
+  {
+   "id": "lite-movie-story-01",
+   "size": 290254280,
+   "sha256": "7b51cbd2b507ea2fbff09b184d06bcaa98aac7940b79d86fb09930b6420fd300",
+   "unpackedSize": 290251640
+  },
+  {
+   "id": "lite-movie-story-02",
+   "size": 166054480,
+   "sha256": "0c688b2c0e43dcbe197239461198fd2e42384252361d1bf8b3758162b128fea5",
+   "unpackedSize": 166054264
+  }
+ ],
+ "entries": [
+  {
+   "path": "native/common_lang/sd/movie/Ver5_movie1_common_pretutorial.cpk",
+   "sourcePack": "lite-movie-story-01",
+   "compress": "store",
+   "unpackedSize": 27412768,
+   "crc32": "97c1ae8b",
+   "sha256": "09f608c6ccfb56088ef3fdfb19d7e09f53a22961db131535a7517d56cb7104a3",
+   "resourceId": "121001",
+   "resourceTag": "PRE_TUTO",
+   "resourceCategory": "movie",
+   "resourceFile": "movie1_common_pretutorial.cpk"
+  },
+  {
+   "path": "native/common_lang/sd/movie/Ver5_movie3_common.cpk",
+   "sourcePack": "lite-movie-story-01",
+   "compress": "store",
+   "unpackedSize": 7470160,
+   "crc32": "8358ccb9",
+   "sha256": "c198cc355d4d0881bc960349d53f2960ebf08afa19cf3a0d2db2c7e1f98b711c",
+   "resourceId": "121004",
+   "resourceTag": "tuto",
+   "resourceCategory": "movie",
+   "resourceFile": "movie3_common.cpk"
+  },
+  {
+   "path": "native/common_lang/sd/unit/Ver5_movie_sg_common.cpk",
+   "sourcePack": "lite-movie-story-02",
+   "compress": "store",
+   "unpackedSize": 166054264,
+   "crc32": "7b8b7e8b",
+   "sha256": "8fbbc1edc15d0edf09e9a7b2a9c3cbe58ca453e434ab74e30d0bc69840ab389e",
+   "resourceId": "9000530",
+   "resourceTag": "tuto",
+   "resourceCategory": "unit",
+   "resourceFile": "movie_sg_common.cpk"
+  }
+ ],
+ "unpackedSize": 200937192,
+ "expectedZip": {
+  "size": 200937816,
+  "sha256": "60a1c03c698c19c58f75f99587747d63cb4555d4b0f6183b2567d43c617911cc"
+ }
+}
