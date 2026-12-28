@@ -1,0 +1,319 @@
+{
+ "schema": 1,
+ "revision": 5000,
+ "version": "2026.12.28.lite.5000",
+ "minAppVersionCode": 9145,
+ "channel": "lite",
+ "liteChannel": {
+  "kind": "lite-core",
+  "plan": "B",
+  "baseRevision": 5000,
+  "separateFromFullRevision": 228,
+  "releaseTag": "lite-v1",
+  "source": {
+   "revision": 228,
+   "version": "2026.12.28.228",
+   "latestSha256": "79a4ed87307d286c3574c5d138189d015d43adc5d07d501adb41ec0d3f84cef0",
+   "packs": 410,
+   "downloadBytes": 36334944387,
+   "installedBytes": 42576972416,
+   "files": 30477
+  },
+  "optionalManifest": {
+   "file": "optional-movies.json",
+   "revision": 5001,
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/optional-movies.json",
+   "mirrorRawUrl": "https://raw.githubusercontent.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/main/lite/optional-movies.json",
+   "categories": [
+    "lb",
+    "beast-cg",
+    "story",
+    "od"
+   ],
+   "packCount": 13
+  },
+  "excluded": {
+   "preparedTables": {
+    "entries": 476,
+    "sourceCompressedBytes": 541131712,
+    "unpackedBytes": 567770029,
+    "reason": "게임이 표에서 다시 만드는 캐시(지워도 무해)"
+   },
+   "movies": {
+    "entries": 217,
+    "downloadBytes": 3764932602,
+    "installedBytes": 3774866312,
+    "where": "optional-movies.json (선택 설치)"
+   }
+  },
+  "requiredFiles": [
+   "static/client/game-assets.apk",
+   "static/mst_decoded/F_UNIT_MST.ndjson",
+   "native/mst/Ver9001_YW9MUm2H.dat"
+  ],
+  "packTargetUnpackedBytes": 0,
+  "notes": [
+   "일반 latest.json(rev 228)은 절대 교체하지 않는다 — 이 매니페스트는 별도 채널(lite-v1) 전용.",
+   "revision 은 일반 채널(228)과 겹치지 않는 별도 번호(5000번대)를 쓴다.",
+   "릴리스 lite-v1 은 반드시 prerelease 로 올린다(GitHub releases/latest 가 일반 릴리스를 계속 가리키게).",
+   "모든 팩은 450 MiB(471,859,200 B) 이하 독립 zip 하나로 올린다(목표 420 MiB)."
+  ],
+  "packTargetZipBytes": 440401920,
+  "maxPackZipBytes": 471859200,
+  "corePackCount": 30,
+  "optionalPackCount": 13
+ },
+ "app": {
+  "version": "0.2.13",
+  "versionName": "offline.2.13-play7.5.101.2",
+  "versionCode": 9333,
+  "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/v143.15.1/exvius-offline-ko-launcher-v7.5.101.2-vc9333.apk",
+  "size": 48707590,
+  "sha256": "360ebb0bcbde27205585f9e4dcda807f5aab4b65d1209e4dd638e2bd629214a7"
+ },
+ "downloadBytes": 12686233866,
+ "installedBytes": 13589756049,
+ "files": 15502,
+ "packs": [
+  {
+   "id": "lite-core-01",
+   "size": 433203900,
+   "unpackedSize": 433183134,
+   "sha256": "91ef4c4f38dd8ba2b562d3ab49fab3a50506a7be1bd2a13ea80cb4e15dddbe72",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-core-01.zip",
+   "file": "lite-core-01.zip"
+  },
+  {
+   "id": "lite-core-02",
+   "size": 440407414,
+   "unpackedSize": 439994188,
+   "sha256": "21af07c5e26ca8ed0b31c9f21b1ebef16dbcc7bd1e410ca3f4887f2e2e5099bf",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-core-02.zip",
+   "file": "lite-core-02.zip"
+  },
+  {
+   "id": "lite-core-03",
+   "size": 439234600,
+   "unpackedSize": 442878983,
+   "sha256": "4b63a25332c659f159c86caf1c1e8bdabc4af708c4648a4ba23feca9b7d75986",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-core-03.zip",
+   "file": "lite-core-03.zip"
+  },
+  {
+   "id": "lite-core-04",
+   "size": 438877706,
+   "unpackedSize": 438858298,
+   "sha256": "6902bf49e981abde9da6799c494872fdbb556df36ab7876d90ec0e238ee5151d",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-core-04.zip",
+   "file": "lite-core-04.zip"
+  },
+  {
+   "id": "lite-core-05",
+   "size": 438894976,
+   "unpackedSize": 438865066,
+   "sha256": "9e61a74896f26eb2a4425ab7ee6cf529cfeae83818de6aa889d549c50c4a0312",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-core-05.zip",
+   "file": "lite-core-05.zip"
+  },
+  {
+   "id": "lite-core-06",
+   "size": 439357594,
+   "unpackedSize": 439327488,
+   "sha256": "39fe0fa0839aa02f9bb8b046a476c164461b5922bcdf6beafe9e33daf5a4b1cd",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-core-06.zip",
+   "file": "lite-core-06.zip"
+  },
+  {
+   "id": "lite-core-07",
+   "size": 438591522,
+   "unpackedSize": 438559776,
+   "sha256": "5ff97d5995b77a7c76dbdea2791c2176a559d928526e1cb17f3761417a99ce25",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-core-07.zip",
+   "file": "lite-core-07.zip"
+  },
+  {
+   "id": "lite-core-08",
+   "size": 438667186,
+   "unpackedSize": 438630080,
+   "sha256": "f2de601f11c58a6dd7a0c1db1ed1db5e0895c387e1bbf2f6688217da05d2a2e4",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-core-08.zip",
+   "file": "lite-core-08.zip"
+  },
+  {
+   "id": "lite-core-09",
+   "size": 422477438,
+   "unpackedSize": 422433952,
+   "sha256": "7038ab5e33622bdea76559af090f6e8842c5aaeb65af5c19202e4e6f733aa4a1",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-core-09.zip",
+   "file": "lite-core-09.zip"
+  },
+  {
+   "id": "lite-core-10",
+   "size": 426844621,
+   "unpackedSize": 426811791,
+   "sha256": "354c6bdcd402364243f41fe8d6e119b1355d205f6069c731a20881c2e3253c06",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-core-10.zip",
+   "file": "lite-core-10.zip"
+  },
+  {
+   "id": "lite-core-11",
+   "size": 433256392,
+   "unpackedSize": 434350813,
+   "sha256": "f2e0e826e34815adefbf7cc7d66437a8d8341274ad7c80b5c5d9684ce0abcd22",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-core-11.zip",
+   "file": "lite-core-11.zip"
+  },
+  {
+   "id": "lite-core-12",
+   "size": 430935630,
+   "unpackedSize": 543111509,
+   "sha256": "6a8f26610aae1f1f9372a6c628dcf8ae7c42e7d8a98d430e19ded5188827b01c",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-core-12.zip",
+   "file": "lite-core-12.zip"
+  },
+  {
+   "id": "lite-core-13",
+   "size": 437716288,
+   "unpackedSize": 588956807,
+   "sha256": "b2f7bf85956b52564274ac4dd8d4d12722000095d632f3dc53ab7112140f43eb",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-core-13.zip",
+   "file": "lite-core-13.zip"
+  },
+  {
+   "id": "lite-core-14",
+   "size": 437293265,
+   "unpackedSize": 437233455,
+   "sha256": "79a9b7783d99644af35b0960c21841638a9bc1fd649e73656a58bf1933ed8b3c",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-core-14.zip",
+   "file": "lite-core-14.zip"
+  },
+  {
+   "id": "lite-core-15",
+   "size": 438400610,
+   "unpackedSize": 462921508,
+   "sha256": "694d7aa783807535107f02553d4c2098ee8fd146e0a24471b5b770b2928f6c28",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-core-15.zip",
+   "file": "lite-core-15.zip"
+  },
+  {
+   "id": "lite-core-16",
+   "size": 439461343,
+   "unpackedSize": 439144937,
+   "sha256": "b8f9e008f88e81202bfabc821d064e81bf28bd799139cc97a2df2e47989aec81",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-core-16.zip",
+   "file": "lite-core-16.zip"
+  },
+  {
+   "id": "lite-core-17",
+   "size": 440325949,
+   "unpackedSize": 440177083,
+   "sha256": "c3582dd9991a259083ad9aa2a823c939c7ec994dad0c4d2a1b5b9f0a8b593ce6",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-core-17.zip",
+   "file": "lite-core-17.zip"
+  },
+  {
+   "id": "lite-core-18",
+   "size": 439982437,
+   "unpackedSize": 439968539,
+   "sha256": "564387a283ab20afc414259188a2271d6bd0e48e2e3fa5d923bd6ff15d61b72e",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-core-18.zip",
+   "file": "lite-core-18.zip"
+  },
+  {
+   "id": "lite-core-19",
+   "size": 423463675,
+   "unpackedSize": 423452631,
+   "sha256": "8aea7adefbff34edbe9271905d4a358809f62e5d8e2567f1b4770876304ca9c6",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-core-19.zip",
+   "file": "lite-core-19.zip"
+  },
+  {
+   "id": "lite-core-20",
+   "size": 439229459,
+   "unpackedSize": 439216419,
+   "sha256": "c8eab12b9c02add690b197fe8364d1177ac2bf44168ebbc7f412f2e72b238f6c",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-core-20.zip",
+   "file": "lite-core-20.zip"
+  },
+  {
+   "id": "lite-core-21",
+   "size": 438572333,
+   "unpackedSize": 438551115,
+   "sha256": "df7bfbfe8494cc7b3171685285352757eac9550bd2ca572696f488329e90ff8a",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-core-21.zip",
+   "file": "lite-core-21.zip"
+  },
+  {
+   "id": "lite-core-22",
+   "size": 437739620,
+   "unpackedSize": 437720986,
+   "sha256": "75cd8deed511cb43854f326bb11e3a9f76facb2378504b0dd5e69a3642db669f",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-core-22.zip",
+   "file": "lite-core-22.zip"
+  },
+  {
+   "id": "lite-core-23",
+   "size": 440041270,
+   "unpackedSize": 440026208,
+   "sha256": "118cd044761290e48caa9936e944847e12092557b5f3699b1630c9dfcd991bb9",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-core-23.zip",
+   "file": "lite-core-23.zip"
+  },
+  {
+   "id": "lite-core-24",
+   "size": 439813245,
+   "unpackedSize": 439799875,
+   "sha256": "41c8e0f041913d14f7231809865a429dac2b08ab2281bac90466a616eb3322a8",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-core-24.zip",
+   "file": "lite-core-24.zip"
+  },
+  {
+   "id": "lite-core-25",
+   "size": 439799238,
+   "unpackedSize": 440456889,
+   "sha256": "8559ec00c2a7a3ad56c7bbc0d2eb2a523c2661130624e9280fc0d7e597292a20",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-core-25.zip",
+   "file": "lite-core-25.zip"
+  },
+  {
+   "id": "lite-core-26",
+   "size": 440261498,
+   "unpackedSize": 451958604,
+   "sha256": "504846d3ad8538ec8ed43d95bc008790120c12caef2aa295d9299a5b6cb29ff9",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-core-26.zip",
+   "file": "lite-core-26.zip"
+  },
+  {
+   "id": "lite-core-27",
+   "size": 423526132,
+   "unpackedSize": 441912834,
+   "sha256": "d6f32cbea5d3350954e21a3ceb4b8121656fc306fa57d21141f0afce9d362c32",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-core-27.zip",
+   "file": "lite-core-27.zip"
+  },
+  {
+   "id": "lite-core-28",
+   "size": 431642453,
+   "unpackedSize": 764791676,
+   "sha256": "d7bbb92b35762f520f89d940ef5cd05c5c2e67021977844cc93f9b586c91f830",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-core-28.zip",
+   "file": "lite-core-28.zip"
+  },
+  {
+   "id": "lite-core-29",
+   "size": 439576959,
+   "unpackedSize": 547566613,
+   "sha256": "617cb2ea355c43c87bc6b4063c0ab88d2bc1a030eab8b3dc09d55b7fdd03b6d4",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-core-29.zip",
+   "file": "lite-core-29.zip"
+  },
+  {
+   "id": "lite-core-30",
+   "size": 38639113,
+   "unpackedSize": 178894792,
+   "sha256": "d71e82bfa998c04c35e24c4399758e5e58fd9ef209d34f82a3eac51c5e9f80a7",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-core-30.zip",
+   "file": "lite-core-30.zip"
+  }
+ ]
+}

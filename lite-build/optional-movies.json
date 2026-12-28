@@ -1,0 +1,210 @@
+{
+ "schema": 1,
+ "revision": 5001,
+ "version": "2026.12.28.lite.5001",
+ "minAppVersionCode": 9145,
+ "channel": "lite-optional-movies",
+ "optionalOf": {
+  "liteManifestFile": "latest-lite.json",
+  "liteRevision": 5000,
+  "liteManifestUrl": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/latest-lite.json",
+  "source": {
+   "revision": 228,
+   "version": "2026.12.28.228",
+   "latestSha256": "79a4ed87307d286c3574c5d138189d015d43adc5d07d501adb41ec0d3f84cef0",
+   "packs": 410,
+   "downloadBytes": 36334944387,
+   "installedBytes": 42576972416,
+   "files": 30477
+  },
+  "mergeRule": "런처가 고른 분류의 팩만 latest-lite.json 의 packs 뒤에 붙이고 revision 을 max(설치된 revision, 이 파일 revision, 본편 revision)+1 로 올려 Download/updates/latest.json 에 쓴다. 이미 설치된 본편 팩은 id+sha256 이 같아 DataUpdates 가 건너뛴다."
+ },
+ "directReuse": {
+  "packId": "data-007",
+  "verified": true,
+  "source": "rev 222 latest.json (403팩 기준선)",
+  "url": "https://github.com/Elvlin/exvius-offline/releases/download/v0.1.0/exvius-data-007.zip",
+  "size": 1454004696,
+  "unpackedSize": 1453991192,
+  "sha256": "c98c348fa95978beffbc5efff1749d532288d9dc3ee1c255af70689ffbd1ce8e",
+  "entries": 63,
+  "allEntriesAreLbMovies": true,
+  "allAreFinalWinners": true,
+  "shadowedEntries": 0,
+  "bucketMix": {
+   "lb-1000": 11,
+   "lb-2000": 46,
+   "lb-4000": 6
+  },
+  "note": "data-007 은 처음부터 끝까지 LB 영화 63편만 담은 팩이고, 403팩 중 어느 팩도 이 63편을 덮어쓰지 않는다(그림자 0). 재포장 없이 그 릴리스 자산을 그대로 선택 팩으로 재사용할 수 있다. 다만 63편이 시리즈 묶음(1000계열 11 · 2000계열 46 · 4000계열 6)에 섞여 있어 4묶음 분할과 함께 쓰면 경로가 겹친다 → 둘 중 하나만 고른다: (기본) LB 4묶음, 또는 (대안) data-007 그대로 + lite-movie-lb-rest 60편 = 5팩 구성."
+ },
+ "alternativeLayouts": [],
+ "packSplitPolicy": {
+  "maxPackZipBytes": 471859200,
+  "targetPackZipBytes": 440401920
+ },
+ "downloadBytes": 3764652646,
+ "installedBytes": 3774866312,
+ "files": 217,
+ "categories": [
+  {
+   "id": "lb",
+   "label": "LB 영화 (필살기 컷인)",
+   "description": "캐릭터 필살기 연출 123편 · 4묶음(1000계열 · 2000계열 · 4000계열 · 느슨한 영상)",
+   "packs": [
+    "lite-movie-lb1000-01",
+    "lite-movie-lb1000-02",
+    "lite-movie-lb1000-03",
+    "lite-movie-lb2000-01",
+    "lite-movie-lb2000-02",
+    "lite-movie-lb2000-03",
+    "lite-movie-lb4000",
+    "lite-movie-lb-loose"
+   ],
+   "entries": 123,
+   "downloadBytes": 2589465079,
+   "installedBytes": 2593485944
+  },
+  {
+   "id": "beast-cg",
+   "label": "거수 CG",
+   "description": "거수(대형 몬스터) CG 64편",
+   "packs": [
+    "lite-movie-beast-01",
+    "lite-movie-beast-02"
+   ],
+   "entries": 64,
+   "downloadBytes": 613782819,
+   "installedBytes": 616570016
+  },
+  {
+   "id": "story",
+   "label": "스토리 영상",
+   "description": "오프닝·6주년 스토리 영상 15편",
+   "packs": [
+    "lite-movie-story-01",
+    "lite-movie-story-02"
+   ],
+   "entries": 15,
+   "downloadBytes": 456308760,
+   "installedBytes": 456305904
+  },
+  {
+   "id": "od",
+   "label": "OD 컷인",
+   "description": "OD 컷인 15편",
+   "packs": [
+    "lite-movie-od"
+   ],
+   "entries": 15,
+   "downloadBytes": 105095988,
+   "installedBytes": 108504448
+  }
+ ],
+ "packs": [
+  {
+   "id": "lite-movie-lb1000-01",
+   "size": 415068822,
+   "unpackedSize": 415063328,
+   "sha256": "9430984ff8495a0c1eff4058cba0facd56b5e90b5137495c09d1263dca7116f3",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-movie-lb1000-01.zip",
+   "file": "lite-movie-lb1000-01.zip"
+  },
+  {
+   "id": "lite-movie-lb1000-02",
+   "size": 413615392,
+   "unpackedSize": 413611800,
+   "sha256": "6a95434688390cb0425a68f84502c1052fc71c8746e601cde46f4ddea8c20216",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-movie-lb1000-02.zip",
+   "file": "lite-movie-lb1000-02.zip"
+  },
+  {
+   "id": "lite-movie-lb1000-03",
+   "size": 408383588,
+   "unpackedSize": 408380416,
+   "sha256": "8945851c1dfa8ff8f99831a3bd7802127e3362ce82a2c8f01dd45271c854c6e6",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-movie-lb1000-03.zip",
+   "file": "lite-movie-lb1000-03.zip"
+  },
+  {
+   "id": "lite-movie-lb2000-01",
+   "size": 433643720,
+   "unpackedSize": 433639288,
+   "sha256": "f6e0f8612390d2965914708f5b2e6e6da9679f0b02441783c66dd9eb50f17cc4",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-movie-lb2000-01.zip",
+   "file": "lite-movie-lb2000-01.zip"
+  },
+  {
+   "id": "lite-movie-lb2000-02",
+   "size": 434367070,
+   "unpackedSize": 434362848,
+   "sha256": "0398b6b08854dd970f6ef77c61b7844bbe2955f6f602f7cd086b1ac480e3a515",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-movie-lb2000-02.zip",
+   "file": "lite-movie-lb2000-02.zip"
+  },
+  {
+   "id": "lite-movie-lb2000-03",
+   "size": 114516442,
+   "unpackedSize": 114515160,
+   "sha256": "696c47ce1d18240655f72f94b7d79c8fb28e78781b8081f22c4f2a1fcb9cd0e8",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-movie-lb2000-03.zip",
+   "file": "lite-movie-lb2000-03.zip"
+  },
+  {
+   "id": "lite-movie-lb4000",
+   "size": 276545840,
+   "unpackedSize": 276543088,
+   "sha256": "b6cacf3b918aba3d5a1cdc3291f21a4f04ae67ad3114cd70eee138abeaad31ab",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-movie-lb4000.zip",
+   "file": "lite-movie-lb4000.zip"
+  },
+  {
+   "id": "lite-movie-lb-loose",
+   "size": 93324205,
+   "unpackedSize": 97370016,
+   "sha256": "2b6acd09914fd028a5f30335b0a0198d2874c03b96eb225550a10eefb15fa304",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-movie-lb-loose.zip",
+   "file": "lite-movie-lb-loose.zip"
+  },
+  {
+   "id": "lite-movie-beast-01",
+   "size": 434466954,
+   "unpackedSize": 434457696,
+   "sha256": "30e1c005133de4713bcd17065b2584c73a560214a353042bf287ec99e89c7d04",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-movie-beast-01.zip",
+   "file": "lite-movie-beast-01.zip"
+  },
+  {
+   "id": "lite-movie-beast-02",
+   "size": 179315865,
+   "unpackedSize": 182112320,
+   "sha256": "593bcab333e4a8f39723cdb8c94369b1944d946ddaffbc378aaa4357521df8ed",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-movie-beast-02.zip",
+   "file": "lite-movie-beast-02.zip"
+  },
+  {
+   "id": "lite-movie-story-01",
+   "size": 290254280,
+   "unpackedSize": 290251640,
+   "sha256": "7b51cbd2b507ea2fbff09b184d06bcaa98aac7940b79d86fb09930b6420fd300",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-movie-story-01.zip",
+   "file": "lite-movie-story-01.zip"
+  },
+  {
+   "id": "lite-movie-story-02",
+   "size": 166054480,
+   "unpackedSize": 166054264,
+   "sha256": "0c688b2c0e43dcbe197239461198fd2e42384252361d1bf8b3758162b128fea5",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-movie-story-02.zip",
+   "file": "lite-movie-story-02.zip"
+  },
+  {
+   "id": "lite-movie-od",
+   "size": 105095988,
+   "unpackedSize": 108504448,
+   "sha256": "0e1b9606fd5f45eb346ac5b0caf1961ab84643767c3bea63c3c5f839d03f3aec",
+   "url": "https://github.com/hoojiwara4742-boop/Exvius-Ko-story-Pack/releases/download/lite-v1/lite-movie-od.zip",
+   "file": "lite-movie-od.zip"
+  }
+ ]
+}
