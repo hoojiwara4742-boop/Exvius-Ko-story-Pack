@@ -1,8 +1,17 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28 21:37:35",
+  "updated_at": "2026-12-31 12:35:00",
   "max_items_per_tab": 20,
   "notices": [
+    {
+      "id": "990029",
+      "tag": "v143.16.0",
+      "title": "v143.16.0 「리뉴얼판」 업데이트 — 길안내 지도 · 실시간 길안내 · 2가지 테마 · 실험실 탭",
+      "date": "2026-12-31 12:31:25",
+      "switch_index": 9029,
+      "tab": "patch",
+      "body_html": "<h2>「리뉴얼판」 v143.16.0 업데이트가 도착했습니다</h2>\n<p>안녕하세요! 길을 알려 주는 <strong>길안내 지도</strong>와 <strong>실시간 길안내</strong>, 화면을 골라 쓰는 <strong>2가지 테마</strong>, 새 <strong>⑤ 실험실</strong> 탭까지 한 번에 들어갔습니다. 런처를 열면 새 앱(약 62MB)과 새 데이터(약 134MB)를 받습니다.</p>\n<h3>1. 길안내 지도</h3>\n<ul>\n<li>지금 보고 있는 화면 위에 <strong>길안내 지도</strong>가 떠서 다음에 갈 곳과 아이템 상자 위치를 한눈에 보여 줍니다.</li>\n<li>원작의 <strong>금빛 날개</strong> 모양 그대로에, 실제 게임 안의 <strong>아이템 도트 514종</strong>을 그대로 보여 줍니다.</li>\n<li>뒤가 비치는 <strong>68% 유리 바</strong>라 게임 화면을 가리지 않고, 버튼 크기를 <strong>1 · 2 · 3단계</strong>로 바꾸거나 한 손가락으로 <strong>[접기]</strong>도 할 수 있습니다.</li>\n</ul>\n<h3>2. 실시간 길안내</h3>\n<p>걸어가는 동안 <strong>바닥에 빛나는 선</strong>으로 가야 할 길을 바로바로 알려 줍니다. 길을 잃거나 헤매지 않도록 다음 갈림길까지 이어서 보여 줍니다.</p>\n<h3>3. 2가지 테마 — 진한 남색 / 펄 화이트</h3>\n<p>화면 분위기를 <strong>진한 남색</strong>과 <strong>펄 화이트</strong> 두 가지 중에 고를 수 있고, 설정에 맞춰 자동으로 바뀝니다.</p>\n<h3>4. ⑤ 실험실 탭 (모두 기본 꺼짐)</h3>\n<ul>\n<li>플레이 설정에 <strong>⑤ 실험실</strong> 탭이 새로 생겼습니다. <strong>자동 보물 줍기</strong> · <strong>탐험 [모두 받기]</strong> · <strong>탐험 [모두 출발]</strong> 세 가지가 들어 있습니다.</li>\n<li>세 가지 모두 <strong>처음에는 꺼져 있습니다.</strong> 원하는 분만 켜면 되고, 스위치만 바꾸면 게임과 세이브에는 아무런 영향이 없습니다.</li>\n<li>중간에 화면을 만지거나 조건이 맞지 않으면 안전하게 멈춥니다.</li>\n</ul>\n<h3>5. 차원의 틈새 배너 130장 한글화 · 문구 160줄 수리</h3>\n<ul>\n<li>차원의 틈새에 남아 있던 영어 배너 <strong>130장</strong>을 모두 한글로 다듬었습니다.</li>\n<li>어빌리티(마테리아) 설명 73종의 '테스트 데이터'를 공식 한글 설명으로 채우고, 각성 설명 1줄 · 몬스터 스킬 5줄 · 미션 8줄을 고쳤습니다. (모두 <strong>160줄</strong>)</li>\n<li>다크 비전 JP 55·56 배너 겹침, 의지의 격돌 이름표 35줄, 탐험 도움말 4편 잠금, 수요일 조각 변환 목록 깨짐도 함께 고쳤습니다.</li>\n</ul>\n<h3>받는 방법</h3>\n<p>런처를 열면 <strong>[지금 업데이트]</strong> 안내가 나오고, 새 앱(약 62MB)과 새 데이터(약 134MB)를 받아 적용합니다. 세이브·설정·지금까지 받은 데이터는 그대로 유지됩니다.</p>\n<ul>\n<li><strong>업데이트 직후 화면이 안 바뀌면 앱을 완전히 껐다 켜 주세요!</strong></li>\n<li><strong>기존 세이브를 먼저 백업해 주세요. 새 버전에서 진행 상황을 확인한 뒤 이전 버전을 정리해 주세요.</strong></li>\n</ul>\n<p>자세한 내용은 <a href=\"https://cafe.naver.com/flatblack1\" style=\"color:#65d9f5;font-weight:bold;text-decoration:underline;\">공식 팬카페</a>와 <a href=\"https://cafe.naver.com/flatblack1/438730\" style=\"color:#65d9f5;font-weight:bold;text-decoration:underline;\">설치·사용 가이드</a>에서 확인하실 수 있습니다.</p>\n<div class=\"warn\">비공식 비영리 팬 활동으로 다듬은 한글판입니다. 오리지널 게임의 권리는 각 권리자에게 있습니다.</div>"
+    },
     {
       "id": "990028",
       "tag": "v143.15.3",
