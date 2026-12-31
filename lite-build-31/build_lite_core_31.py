@@ -42,7 +42,14 @@ def download_asset(asset_id, dest):
         if p.returncode != 0: raise SystemExit("download failed: " + err.decode(errors="replace")[:600])
 
 def delete_asset(asset_id):
-    gh("api", "-X", "DELETE", "repos/%s/releases/assets/%s" % (REPO, asset_id))
+    last = ""
+    for k in range(6):
+        r = subprocess.run(["gh", "api", "-X", "DELETE", "repos/%s/releases/assets/%s" % (REPO, asset_id)], capture_output=True)
+        if r.returncode == 0: return
+        last = (r.stderr or b"").decode(errors="replace")[:300]
+        if "404" in last or "Not Found" in last: return
+        time.sleep(2 + k * 2)
+    raise SystemExit("delete failed: asset %s: %s" % (asset_id, last))
 
 def upload_asset(tag, path, name, clobber):
     a = ["release", "upload", tag, "%s#%s" % (path, name), "-R", REPO]
@@ -88,20 +95,27 @@ elif PHASE == "lite":
     staging = find_release("tmp-lite-parts-1231")
     sassets = {a["name"]: a for a in list_assets(staging["id"])}
     lrel = find_release("lite-v1")
+    la = {a["name"]: a for a in list_assets(lrel["id"])}
     for pack in PACKS:
-        out = assemble(pack, sassets, staging["id"])
-        upload_asset("lite-v1", out, pack["name"], clobber=True)
-        os.remove(out)
-        la = {a["name"]: a for a in list_assets(lrel["id"])}
         a = la.get(pack["name"])
-        if not a or a["size"] != pack["size"] or a.get("digest") != "sha256:" + pack["sha256"] or a["state"] != "uploaded":
-            raise SystemExit("post-verify failed for %s: %s" % (pack["name"], json.dumps(a)[:500]))
+        done = bool(a and a["size"] == pack["size"] and a.get("digest") == "sha256:" + pack["sha256"] and a["state"] == "uploaded")
+        if not done:
+            out = assemble(pack, sassets, staging["id"])
+            upload_asset("lite-v1", out, pack["name"], clobber=True)
+            os.remove(out)
+            la = {a["name"]: a for a in list_assets(lrel["id"])}
+            a = la.get(pack["name"])
+            if not a or a["size"] != pack["size"] or a.get("digest") != "sha256:" + pack["sha256"] or a["state"] != "uploaded":
+                raise SystemExit("post-verify failed for %s: %s" % (pack["name"], json.dumps(a)[:500]))
         for p in pack["parts"]:
-            delete_asset(sassets[p["asset"]]["id"])
+            aa = sassets.get(p["asset"])
+            if aa is None: continue
+            delete_asset(aa["id"])
             del sassets[p["asset"]]
-        log("%s OK size=%s digest=%s  elapsed=%.0fs" % (pack["name"], a["size"], a["digest"][:30], time.time() - t0))
+        log("%s %s size=%s digest=%s  elapsed=%.0fs" % (pack["name"], "already done" if done else "OK", a["size"], a["digest"][:30], time.time() - t0))
     la = list_assets(lrel["id"])
     if len(la) != 46: raise SystemExit("lite-v1 asset count != 46: %d" % len(la))
+    if len(sassets) != 0: raise SystemExit("staging parts still left: %d" % len(sassets))
     log("LITE PHASE DONE lite-v1 assets=%d staging_left=%d" % (len(la), len(sassets)))
 else:
     raise SystemExit("unknown phase " + PHASE)
